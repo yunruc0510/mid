@@ -49,8 +49,8 @@
 ## 專案部署連結
 
 1. **Prompt 說明檔 (GitHub)**：  
-   `https://github.com/yunching0327-alt/mid_D1577157/blob/main/README.md`
+   `https://github.com/yunruc0510/mid`
 2. **InfinityFree 部署網址**：  
-   `http://d1577157midterm.infinityfree.me`
+   `https://d1446686mid.mydiscussion.net/?i=1`
 3. **Vercel 部署網址**：  
-   `https://d1577157midterm.vercel.app`
+   `https://mid-murex-three.vercel.app/`
